@@ -1,0 +1,4 @@
+ID,poHeader_ID,lineItemNo,material,description,orderedQty,uom,netPrice,lineItemNetValue,status
+1,1001,10,MAT-45871,"High-precision motor",50,EA,900.75,42810.00,OPEN
+2,1001,20,MAT-45872,"Sensor module",20,EA,150.00,3000.00,OPEN
+3,1002,10,MAT-90001,"Bearing",100,EA,20.00,2000.00,OPEN

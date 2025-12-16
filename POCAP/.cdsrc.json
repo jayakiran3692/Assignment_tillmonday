@@ -1,0 +1,23 @@
+{
+  "requires": {
+    "db": {
+      "kind": "sqlite",
+      "model": [
+        "db/schema",
+        "srv"
+      ]
+    },
+    "[production]": {
+      "db": {
+        "kind": "hana"
+      }
+    }
+  },
+  "odata": {
+    "version": "v4",
+    "format": "structured"
+  },
+  "features": {
+    "assert_integrity": "DB"
+  }
+}

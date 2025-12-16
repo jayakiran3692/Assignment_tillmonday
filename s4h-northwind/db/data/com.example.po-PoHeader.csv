@@ -1,0 +1,3 @@
+ID,poNumber,vendor,companyCode,documentDate,totalPOValue,currency,status
+1001,PO2025-001,VEND100,1000,2025-12-10,45000.50,USD,OPEN
+1002,PO2025-002,VEND200,1000,2025-12-11,12000.00,USD,OPEN
